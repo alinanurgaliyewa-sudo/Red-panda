@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedPanda App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone-frame">
+    <div class="app-container">
+
+        <section id="p-reg" class="page active">
+            <div class="status-bar"><span>13:00</span><span>📶 🔋</span></div>
+            <div class="reg-header">
+                <div><h2 class="script-font">Registration</h2><h3 class="script-font">Profile</h3></div>
+                <div class="avatar-circle">👤<br><small>edit</small></div>
+            </div>
+            <div class="reg-form">
+                <label class="script-font">Username</label>
+                <input type="text" id="userName" class="bottom-line-input" placeholder="Type here...">
+                
+                <label class="script-font">Age</label>
+                <div class="chips" id="age-group">
+                    <span onclick="selectChip(this)">♡ 14-18</span>
+                    <span onclick="selectChip(this)">♡ 19-25</span>
+                    <span onclick="selectChip(this)">♡ 26-36</span>
+                    <span onclick="selectChip(this)">♡ 37+</span>
+                </div>
+
+                <label class="script-font">Gender</label>
+                <div class="chips" id="gender-group">
+                    <span onclick="selectChip(this)">♡ Women</span>
+                    <span onclick="selectChip(this)">♡ Man</span>
+                </div>
+
+                <label class="script-font">Your color :</label>
+                <div class="heart-colors">
+                    <span onclick="selectHeart(this)">💙</span>
+                    <span onclick="selectHeart(this)">🖤</span>
+                    <span onclick="selectHeart(this)">💚</span>
+                    <span onclick="selectHeart(this)">❤️</span>
+                    <span onclick="selectHeart(this)">🧡</span>
+                </div>
+            </div>
+            
+            <div class="nav-container">
+                <button class="nav-next-btn" onclick="goToLanguages()">
+                    <span class="heart-icon">♡</span> Next →
+                </button>
+            </div>
+        </section>
+
+        <section id="p-lang" class="page">
+            <div class="lang-header">
+                <div><h2 class="script-font">Hello!</h2><p class="script-font">Which language .....</p></div>
+                <div class="logo-space">
+                    <img src="panda_round.png" class="round-panda">
+                    <p class="logo-label">Your Photo</p> 
+                </div>
+            </div>
+            <div class="lang-list">
+                <div class="lang-row" onclick="toggleLang(this)">English <span class="heart">♡</span></div>
+                <div class="lang-row" onclick="toggleLang(this)">Russian <span class="heart">♡</span></div>
+                <div class="lang-row" onclick="toggleLang(this)">Turkmen <span class="heart">♡</span></div>
+                <div class="lang-row" onclick="toggleLang(this)">Chinese <span class="heart">♡</span></div>
+            </div>
+            <div class="nav-container">
+                <button class="nav-next-btn" onclick="showPage('p-welcome')">
+                    <span class="heart-icon">♡</span> Next →
+                </button>
+            </div>
+        </section>
+
+        <section id="p-welcome" class="page">
+            <div class="center-hero">
+                <img src="86478.jpg" class="big-panda">
+                <h1 class="script-font">Hello! I am Red panda.<br>Your best friend</h1>
+                <div class="nav-container">
+                    <button class="nav-next-btn" onclick="showPage('p-plans')">
+                        <span class="heart-icon">♡</span> Next →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="p-plans" class="page">
+            <h2 class="script-font title-large">♡ Daily plans</h2>
+            <div class="plans-menu">
+                <div class="plan-item" onclick="showPage('p-solve')">♡ Solve problem</div>
+                <div class="plan-item" onclick="showPage('p-edu')">♡ About education</div>
+                <div class="plan-item" onclick="showPage('p-relax')">♡ Write and Relax</div>
+            </div>
+            <img src="panda_sleeping.png" class="sleep-panda">
+        </section>
+
+        <section id="p-relax" class="page">
+            <button class="back-btn" onclick="showPage('p-plans')">← Back</button>
+            <h2 class="script-font">Relax Time</h2>
+            <div class="chat-area">
+                <p class="panda-bubble">Just breathe and write... I'm here.</p>
+                <textarea placeholder="Write your feelings here..."></textarea>
+            </div>
+            <button class="action-btn">Relax with Panda</button>
+        </section>
+
+        <section id="p-solve" class="page"><button class="back-btn" onclick="showPage('p-plans')">← Back</button><h2 class="script-font">Solve Problem</h2><div class="chat-area"><p class="panda-bubble">What happened?</p><textarea></textarea></div></section>
+        <section id="p-edu" class="page"><button class="back-btn" onclick="showPage('p-plans')">← Back</button><h2 class="script-font">Education</h2><div class="chat-area"><p class="panda-bubble">Study goal?</p><textarea></textarea></div></section>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
